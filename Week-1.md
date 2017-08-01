@@ -1,1 +1,1 @@
-Some notes on what we've discussed on week 1
+Some notes on what we've discussed/learnt on week 1.
