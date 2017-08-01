@@ -6,7 +6,7 @@ Book to follow currently:
 
 [R for Data Science](http://r4ds.had.co.nz/)
 
-This week we're covering the first few chapters covering charts and graphics.
+This week we're covering the first few chapters covering charts and charts and graphics. A page on notes is [[here|Week 1]]
 
 ## Other ideas
 * Dive straight into a kaggle project- Learn as we go
