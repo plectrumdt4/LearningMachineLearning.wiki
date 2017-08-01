@@ -1,0 +1,1 @@
+Some notes on what we've discussed on week 1
