@@ -6,7 +6,7 @@ Book to follow currently:
 
 [R for Data Science](http://r4ds.had.co.nz/)
 
-This week we're covering the first few chapters covering charts and charts and graphics. A page on notes is [[here|Week 1]]
+On 15th August we'll be looking at chapters 4 and 5, data transformations. Pick out the key exercies and concepts
 
 ## Other ideas
 * Stick with the current book but experiment solving problems with Python as well as R
@@ -16,4 +16,4 @@ This week we're covering the first few chapters covering charts and charts and g
 * Sign up for a course like this- [python-for-data-science-and-machine-learning-bootcamp](https://www.udemy.com/python-for-data-science-and-machine-learning-bootcamp/)
 
 ## Past weeks
-* [[Week 1]]
+* [[Week 1]]- chapter 3 covering charts and charts and graphics
