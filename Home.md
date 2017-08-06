@@ -6,7 +6,7 @@ Book to follow currently:
 
 [R for Data Science](http://r4ds.had.co.nz/)
 
-On 15th August we'll be looking at chapters 4 and 5, data transformations. Pick out the key exercises and concepts
+On 15th August we'll be looking at chapters 4 and 5, data transformations. Pick out the key exercises and concepts. Mike will lead this to make sure he actually does the work.
 
 ## Other ideas
 * Stick with the current book but experiment solving problems with Python as well as R
